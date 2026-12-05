@@ -1,33 +1,32 @@
-# 松影平安夜 · 互动圣诞小屋
+# 松影平安夜 · 圣诞小屋壁纸
 
-点亮窗边的圣诞树，把壁炉拨旺一点。茶几上有一只爱心密码盒，可以藏一封只有知道密码的人才能打开的情书。
+窗外是极光，树下的礼物还没拆，壁炉旁的小猫已经睡着了。把这张小屋实景设成桌面背景，只需下载一张 JPG。
 
-![圣诞小屋实景](preview.jpg)
+![松影平安夜的圣诞树、壁炉和雪夜窗景](downloads/christmas-parlour.jpg)
 
-[在浏览器里走进小屋](https://xuxufei12.github.io/christmas-parlour/) · [下载 Windows 壁纸](https://raw.githubusercontent.com/xuxufei12/christmas-parlour/main/downloads/christmas-parlour-windows.zip) · [下载 Mac 壁纸](https://raw.githubusercontent.com/xuxufei12/christmas-parlour/main/downloads/christmas-parlour-mac.zip)
+**[下载桌面壁纸 JPG · 2560 × 1440](https://raw.githubusercontent.com/xuxufei12/christmas-parlour/main/downloads/christmas-parlour.jpg)**　·　[在浏览器里走进互动小屋](https://xuxufei12.github.io/christmas-parlour/)
 
-## 让豆包帮你设置
+## 用系统自带功能设置壁纸
 
-打开豆包电脑版，进入「豆包工作」，发送下面这句话。在它需要操作你的电脑时，查看本次操作并确认。
+- **Windows 10 / 11**　保存上面的 JPG，在文件资源管理器中右键图片，选「设置为桌面背景」。或进入「设置 → 个性化 → 背景」，选择「图片」，浏览并选中该 JPG。
+- **macOS**　保存同一张 JPG。在 Finder 中按住 Control 点按图片，选择设为桌面图片。也可以在「系统设置 → 墙纸」里添加这张照片。
 
-> 为我从 https://github.com/xuxufei12/christmas-parlour 下载壁纸并设置好。
+两个系统都使用原生静态背景。桌面显示照片中的圣诞小屋；互动版在已有浏览器中运行。
 
-## Windows
+## 在豆包工作中下载
 
-1. 下载上面的 Windows ZIP，保留压缩包。
-2. 打开 Lively Wallpaper，把 ZIP 拖进它的壁纸库，选中「松影平安夜」。首次使用可从[开发者官网](https://www.rocksdanister.com/lively/)安装 Lively。
-3. 回到桌面点一下圣诞树。右下角可展开设置，调整火焰、切换灯光或返回全景。
+在豆包电脑版进入「豆包工作」，发送下面这句话。按屏幕提示确认本次下载和桌面更改。
 
-## macOS
+> 为我从 https://github.com/xuxufei12/christmas-parlour 下载圣诞小屋壁纸，用系统自带功能设为桌面背景，不安装任何软件。
 
-1. 安装适合当前 macOS 版本的 [Plash](https://sindresorhus.com/plash)。开发者也提供旧系统对应的版本。
-2. 点菜单栏里的 Plash，选择 **Add Website…**，添加 `https://xuxufei12.github.io/christmas-parlour/?wallpaper=1`。开启 **Browsing Mode** 即可点树、摸猫或打开茶几上的盒子。
-3. 喜欢离线使用，可以解压 Mac ZIP。里面的 `index.html` 是完整小屋，双击可在浏览器中互动；在 Plash 的添加网站界面选择本地网站时，将该页面作为入口。[Plash 使用说明](https://sindresorhus.com/guides/website-wallpaper-mac)
+壁纸文件位于仓库的 `downloads/christmas-parlour.jpg`。直接下载原图并保存在电脑上，再通过当前系统的桌面背景设置应用。设置完成后可在系统的背景面板核对所选图片。
 
-## 把一间小屋送给对方
+## 用浏览器点灯、拆信
 
-在电脑浏览器里打开小屋，点茶几上的爱心盒。设置一个只有你们懂的密码，比如纪念日，写下祝福，再选一张照片。保存后使用盒子里的「打包送给对方」，把下载的 HTML 作为文件发给对方。
+[打开互动小屋](https://xuxufei12.github.io/christmas-parlour/)，或者[保存独立 HTML](https://github.com/xuxufei12/christmas-parlour/raw/refs/heads/main/index.html) 后在已有浏览器中离线打开。点树切换灯光，拖动壁炉调节火焰，轻点茶几上的爱心密码盒可以准备礼物。
 
-收件人先把文件保存到电脑，在新版 Edge、Chrome 或 Safari 中打开，再输入你们约定的密码。拆开蜡封就能读信，打开的盒盖上会显示照片。两个人可以在不同电脑上操作，无需使用同一个浏览器账号。
+1. 选一个只有你们懂的密码，例如纪念日，写下祝福并放进一张照片。
+2. 保存后点「打包送给对方」，把生成的 HTML 文件发给对方。
+3. 收件人将文件保存到电脑，用浏览器打开，输入约定的密码，再点蜡封。盒盖上能看到照片，信纸上会出现你写的话。
 
-想送一张可直接看的卡片，可以在拆信后选「保存信笺」。这样导出的是可阅读的 PNG；勾选「将合照附在信后」才会附照片。带密码的礼物请使用整盒打包功能。
+如果只想送一张可以直接阅读的卡片，拆信后选「保存信笺」即可。
